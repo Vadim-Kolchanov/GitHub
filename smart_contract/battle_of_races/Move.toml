@@ -1,0 +1,17 @@
+[package]
+name = "battle_of_races"
+version = "0.0.1"
+edition = "2024.beta"
+license = "MIT"
+authors = ["Vadim Kolchanov (kolchanov.dev@gmail.com)"]
+
+[dependencies]
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/testnet" }
+
+[addresses]
+battle_of_races = "0x0"
+verification_key = "0x1102cf90c644ac4ff02aa27420242472ad425f98078afbdc78dfee2bd8eb0f02"
+
+[dev-dependencies]
+
+[dev-addresses]
